@@ -1,0 +1,11 @@
+moon = "latest"
+uv = "latest"
+
+[tools.python]
+backend = "uv"
+
+[tools.node]
+bundled-npm = true
+
+[settings]
+auto-install = true

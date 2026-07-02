@@ -1,0 +1,10 @@
+# moon artefacts
+.moon/cache/
+.moon/hooks/
+
+# python artefacts
+.venv/
+__pycache__/
+
+# environment artefacts
+.env
